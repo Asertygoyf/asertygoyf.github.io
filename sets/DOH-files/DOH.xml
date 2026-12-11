@@ -1,0 +1,628 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>DOH</name>
+			<longname>The Simpsons</longname>
+			<settype>Custom</settype>
+			<releasedate>2026-12-11</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>Maude Flanders</name>
+			<text>Whenever Maude Flanders or another creature you control enters, you gain 1 life.
+When Maude Flanders dies, you may exile her from your graveyard. If you do, create a token that&apos;s a copy of her, except that token is also Spirit and has flying.</text>
+			<set rarity="rare" picurl="https://asertygoyf.github.io/sets/DOH-files/img/0.png" num="3">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Rod and Todd Flanders</name>
+			<text>Whenever you gain life, put a +1/+1 counter on Rod and Todd Flanders.
+{3}{W}, Discard this card: You gain 2 life. Create two 2/2 colorless Toy artifact creature tokens. Activate only as a sorcery.</text>
+			<set rarity="uncommon" picurl="https://asertygoyf.github.io/sets/DOH-files/img/1.png" num="5">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Child</type>
+				<maintype>Creature</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>0/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ned Flanders</name>
+			<text>Lifelink
+If you would create a number of tokens less than the amount of life you&apos;ve gained this turn, instead create those tokens plus an additional number of those tokens of your choice equal to the difference.
+If a number of +1/+1 counters lesser than the amount of life you&apos;ve gained this turn would be put on a creature you control, that many +1/+1 counters are put on it instead.</text>
+			<set rarity="mythic" picurl="https://asertygoyf.github.io/sets/DOH-files/img/2.png" num="4">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Aurora Borealis</name>
+			<text>Enchant land
+Whenever enchanted land is tapped for mana, its controller adds an additional {G}. Then if it isn&apos;t that player&apos;s turn, also adds an additional {U}. Then if it&apos;s a combat phase, also adds an additional {R}. Then if enchanted land is a Springfield land, also adds an additional {W}. Then if enchanted land&apos;s name is Skinner&apos;s Kitchen, also adds an additional {B}.</text>
+			<set rarity="mythic" picurl="https://asertygoyf.github.io/sets/DOH-files/img/3.png" num="22">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>WUBRG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Take this Object</name>
+			<text>Choose one —
+• Target player creates a 3/3 colorless Toy artifact creature token and loses 3 life.
+• Target player creates a Food token and sacrifices a creature of their choice.</text>
+			<set rarity="uncommon" picurl="https://asertygoyf.github.io/sets/DOH-files/img/4.png" num="13">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Repeated Accusation</name>
+			<text>Each card&apos;s name chosen by abilities of permanents your opponents control is changed to Homer Simpson.
+Your opponents can only choose Homer Simpson while choosing card names.
+{2}{R}: Create a 1/1 white Child creature token. Suspect it. (A suspected creature has menace and can&apos;t block.)</text>
+			<set rarity="rare" picurl="https://asertygoyf.github.io/sets/DOH-files/img/5.png" num="19">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Octuplets</name>
+			<text>Create a 1/1 white Child creature token. Then populate seven times. (To populate, create a token that&apos;s a copy of a creature token you control.)</text>
+			<set rarity="rare" picurl="https://asertygoyf.github.io/sets/DOH-files/img/6.png" num="33">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3GGWW</manacost>
+				<cmc>7</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Negligence</name>
+			<text>Draw two cards. Then discard a card unless you&apos;ve committed a crime this turn. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)</text>
+			<set rarity="uncommon" picurl="https://asertygoyf.github.io/sets/DOH-files/img/7.png" num="9">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Natural Enemies</name>
+			<text>Choose target creature you control and another target creature. If they both share a creature type, put a +1/+1 counter on any number of them. Then you may have those creatures fight each other.</text>
+			<set rarity="uncommon" picurl="https://asertygoyf.github.io/sets/DOH-files/img/8.png" num="25">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Montgomery Burns</name>
+			<text>Whenever you commit a crime for the first time each turn, create a Treasure token. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)
+At the beginning of your second main phase, you draw X cards and lose X life, where X is the number of Treasures you control.</text>
+			<set rarity="mythic" picurl="https://asertygoyf.github.io/sets/DOH-files/img/9.png" num="32">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Elder Human Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>2UBR</manacost>
+				<cmc>5</cmc>
+				<colors>UBR</colors>
+				<coloridentity>UBR</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Marketing Project</name>
+			<text>Whenever a nontoken creature you control enters, if it doesn&apos;t have the same name as another creature you control or a creature card in your graveyard, create 3/3 colorless Toy artifact creature token.</text>
+			<set rarity="rare" picurl="https://asertygoyf.github.io/sets/DOH-files/img/10.png" num="24">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>3G</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Kang and Kodos</name>
+			<text>At the beginning of your end step, each player secretly votes for Kang or Kodos, then those votes are revealed. If Kang gets more votes, draw three cards. If Kodos gets more votes or the vote is tied, create a 2/2 blue Alien creature token for each Kodos vote.</text>
+			<set rarity="rare" picurl="https://asertygoyf.github.io/sets/DOH-files/img/11.png" num="31">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Alien Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>4UB</manacost>
+				<cmc>6</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Jasper Beardley</name>
+			<text>Whenever a player casts a spell from anywhere other than their hand, Jasper Beardley deals 2 damage to that player.
+Whenever a player pays an additional or optional cost of a spell, Jasper Beardley deals 2 damage to that player.</text>
+			<set rarity="uncommon" picurl="https://asertygoyf.github.io/sets/DOH-files/img/12.png" num="18">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Elder Human Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Hank Scorpio</name>
+			<text>Whenever Hank Scorpio attacks, exile the top card of your library and Hank Scorpio gets +X/-X until end of turn, where X is that card&apos;s mana value. Then if both Hank Scorpio&apos;s power and toughness are greater than zero, you may repeat this process. During any turn you attacked with a legendary Villain, you may play that cards.</text>
+			<set rarity="rare" picurl="https://asertygoyf.github.io/sets/DOH-files/img/13.png" num="30">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Soldier Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>3BR</manacost>
+				<cmc>5</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>0/8</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Go Something Something</name>
+			<text>Gain control of target creature until end of turn. Untap that creature. It gains haste until end of turn. You may have that creature become your main character until you lose control of it. (If a triggered ability of a main character triggers, it triggers an additional time.)</text>
+			<set rarity="uncommon" picurl="https://asertygoyf.github.io/sets/DOH-files/img/14.png" num="17">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Frank Grimes</name>
+			<text>Delirium — Whenever Frank Grimes attacks, if there are four or more card types among cards in your graveyard, you may have Frank Grimes become a copy of any creature on the battlefield, except his name is Homer Simpson.</text>
+			<set rarity="uncommon" picurl="https://asertygoyf.github.io/sets/DOH-files/img/15.png" num="16">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Employee</type>
+				<maintype>Creature</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Flanders, the Devil</name>
+			<text>Menace
+Whenever Flanders deals combat damage to a player, Flanders deals 3 damage to you and that player. You and that player each create a Food token. (It&apos;s an artifact with &quot;{2}, {T}, Sacrifice this token: You gain 3 life.&quot;)</text>
+			<set rarity="rare" picurl="https://asertygoyf.github.io/sets/DOH-files/img/16.png" num="15">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Devil Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dignity</name>
+			<text>Flash
+When this creature enters, up to one target creature loses all abilities, and has base power and toughness 1/1 until end of turn.
+Evoke {W} (You may cast this spell for its evoke cost. If you do, it&apos;s sacrificed when it enters.)</text>
+			<set rarity="rare" picurl="https://asertygoyf.github.io/sets/DOH-files/img/17.png" num="2">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elemental Incarnation</type>
+				<maintype>Creature</maintype>
+				<manacost>3WW</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Colossus Knife</name>
+			<text>When this Equipment enters, you may have it become a copy of any Equipment on the battlefield, except it loses all its equip abilities. Then this gains &quot;Equipped creature gets +10/+10 and loses flying&quot; and equip {8}.</text>
+			<set rarity="rare" picurl="https://asertygoyf.github.io/sets/DOH-files/img/18.png" num="36">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>All the Money in the World</name>
+			<text>Search your library for a non-Dinosaur creature card with mana value X or less and put it onto the battlefield. Then shuffle. That creature enters as your main character. (If a triggered ability of a main character triggers, it triggers an additional time.)</text>
+			<set rarity="rare" picurl="https://asertygoyf.github.io/sets/DOH-files/img/19.png" num="21">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>XGG</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>See my Vest</name>
+			<text>As an additional cost to cast this spell, sacrifice a creature or pay {3}.
+Perform 5. (Put a +1/+1 counter on each of five creatures you control. If you don&apos;t control enough creatures, create a 0/0 Bard creature token and put the rest of the counters on it.)</text>
+			<set rarity="common" picurl="https://asertygoyf.github.io/sets/DOH-files/img/20.png" num="27">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Flaming Moe&apos;s</name>
+			<text>Flaming Moe&apos;s deals 4 damage to any target.
+Perform 4. (Put a +1/+1 counter on each of four creatures you control. If you don&apos;t control enough creatures, create a 0/0 Bard creature token and put the rest of the counters on it.)</text>
+			<set rarity="uncommon" picurl="https://asertygoyf.github.io/sets/DOH-files/img/21.png" num="14">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>4RR</manacost>
+				<cmc>6</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Canyonero</name>
+			<text>When this creature enters, perform 3. (Put a +1/+1 counter on each of three creatures you control. If you don&apos;t control enough creatures, create a 0/0 Bard creature token and put the rest of the counters on it.)
+Crew 3</text>
+			<set rarity="uncommon" picurl="https://asertygoyf.github.io/sets/DOH-files/img/22.png" num="29">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Vehicle</type>
+				<maintype>Artifact</maintype>
+				<manacost>2RG</manacost>
+				<cmc>4</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>The Superfriends</name>
+			<text>At the beginning of your end step, for each permanent you control that you&apos;ve put one or more counters on this turn, put that many counters on that permanent.</text>
+			<set rarity="rare" picurl="https://asertygoyf.github.io/sets/DOH-files/img/23.png" num="34">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Child Scientist</type>
+				<maintype>Creature</maintype>
+				<manacost>2URW</manacost>
+				<cmc>5</cmc>
+				<colors>WUR</colors>
+				<coloridentity>WUR</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Third Dimension</name>
+			<text>All instances of the word &quot;once&quot; and &quot;twice&quot; in the text of spells and other permanents you control are changed to the word &quot;thrice.&quot;
+All instances of the sentence &quot;first time&quot; and &quot;second time&quot; in the text of spells and other permanents you control are changed to the sentence &quot;first, second, and third time&quot;.</text>
+			<set rarity="rare" picurl="https://asertygoyf.github.io/sets/DOH-files/img/24.png" num="28">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Becoming Vegetarian</name>
+			<text>Flash
+Enchant noncreature nonland permanent
+Enchanted permanent is a colorless Food artifact with &quot;{2}, {T}, Sacrifice this artifact: You gain 3 life&quot; and loses all other card types and abilities.</text>
+			<set rarity="uncommon" picurl="https://asertygoyf.github.io/sets/DOH-files/img/25.png" num="23">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Strangle</name>
+			<text>Strangle deals 3 damage to target creature or planeswalker.</text>
+			<set rarity="common" picurl="https://asertygoyf.github.io/sets/DOH-files/img/26.png" num="20">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Say the Line</name>
+			<text>Target creature you control becomes a main character. It also gets +2/+2 until end of turn. (If a triggered ability of a main character triggers, it triggers an additional time.)</text>
+			<set rarity="common" picurl="https://asertygoyf.github.io/sets/DOH-files/img/27.png" num="6">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Bunk with Me Tonight</name>
+			<text>Perform 2. (Put a +1/+1 counter on each of two creatures you control. If you don&apos;t control enough creatures, create a 0/0 Bard creature token and put the rest of the counters on it.)</text>
+			<set rarity="common" picurl="https://asertygoyf.github.io/sets/DOH-files/img/28.png" num="1">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Krusty Burglar</name>
+			<text>You may cast this card from your graveyard if you&apos;ve committed a crime this turn. If you do, this creature enters with a finality counter on it. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)</text>
+			<set rarity="common" picurl="https://asertygoyf.github.io/sets/DOH-files/img/29.png" num="35">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Performer Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>2B/R</manacost>
+				<cmc>3</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Clever Cat Burglar</name>
+			<text>Whenever you commit a crime for the first time each turn, put a +1/+1 counter on this creature. It can&apos;t be blocked this turn. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)</text>
+			<set rarity="common" picurl="https://asertygoyf.github.io/sets/DOH-files/img/30.png" num="7">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elder Human Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Nuclear Physics Professor</name>
+			<text>Mentor (Whenever this creature attacks, put a +1/+1 counter on target attacking creature with lesser power.)
+{1}{U}: This creature has base power and toughness 4/2 until end of turn.</text>
+			<set rarity="common" picurl="https://asertygoyf.github.io/sets/DOH-files/img/31.png" num="10">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elder Human Scientist</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Old Man Yells at Cloud</name>
+			<text>Choose one —
+• Destroy target creature with flying.
+• Mill four cards. You may put a permanent card from among of them into your hand.</text>
+			<set rarity="common" picurl="https://asertygoyf.github.io/sets/DOH-files/img/32.png" num="26">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Guy Incognito</name>
+			<text>Guy Incognito enters as a main character. You may also have him enter as a copy of a creature you control, except his name is Guy Incognito. (If a triggered ability of a main character triggers, it triggers an additional time.)</text>
+			<set rarity="uncommon" picurl="https://asertygoyf.github.io/sets/DOH-files/img/33.png" num="8">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Shapeshifter</type>
+				<maintype>Creature</maintype>
+				<manacost>2UU</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>0/0</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fall In Your Own Grave</name>
+			<text>Return target creature card from your graveyard to the battlefield. It enters as a main character. (If a triggered ability of a main character triggers, it triggers an additional time.)</text>
+			<set rarity="uncommon" picurl="https://asertygoyf.github.io/sets/DOH-files/img/34.png" num="11">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>4B</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Patty and Selma</name>
+			<text>Deathtouch, lifelink
+When Patty and Selma die, create a 1/3 black Horror creature token with deathtouch and a 3/1 black Nightmare creature token with lifelink.</text>
+			<set rarity="rare" picurl="https://asertygoyf.github.io/sets/DOH-files/img/35.png" num="12">DOH</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>2BB</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+	</cards>
+</cockatrice_carddatabase>
